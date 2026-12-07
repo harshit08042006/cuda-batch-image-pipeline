@@ -1,0 +1,15 @@
+# Build products
+bin/batch_image_pipeline
+*.o
+
+# Full per-stage outputs (~230 MB); samples, logs, CSV and montages are kept.
+output/gray/
+output/blur/
+output/edges/
+output/binary/
+output/equalized/
+output/no_npp/
+output/benchmark/
+output/before_after/*.ppm
+
+.DS_Store
