@@ -37,6 +37,9 @@ Any folder of 8-bit binary `.pgm`/`.ppm` files can be used instead: `--input my_
 * An NVIDIA GPU.
 * Optional: Python 3 + Pillow, only to convert the montages to PNG while packaging.
 
+## Run on Google Colab (no local NVIDIA GPU needed)
+Open [run_on_colab.ipynb](https://colab.research.google.com/github/harshit08042006/cuda-batch-image-pipeline/blob/main/run_on_colab.ipynb), select **Runtime → Change runtime type → T4 GPU**, then **Runtime → Run all**. The notebook clones this repo, runs `./run.sh`, shows the summaries and before/after images, and downloads `proof_of_execution.tar.gz`.
+
 ## Build
 ```bash
 make                 # NPP + custom kernels  ->  bin/batch_image_pipeline
